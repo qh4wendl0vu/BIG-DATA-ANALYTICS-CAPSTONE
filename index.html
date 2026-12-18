@@ -5,16 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-          content="Qhawe's professional Data and Business Analytics portfolio.">
+    <meta name="description" content="Qhawe Ndlovu — Business Administration graduate with completed Big Data Analytics training and practical projects in Excel, Power BI, SQL and Python.">
 
-    <title>Qhawe | Data & Business Analytics Portfolio</title>
+    <meta name="theme-color" content="#101d2d">
+
+    <title>Qhawe Ndlovu | Data & Business Analytics</title>
 
     <style>
-
-        /* =========================
-           1. GLOBAL STYLING
-        ========================= */
+        :root {
+            --navy: #101d2d;
+            --navy-light: #182a3f;
+            --teal: #16b8a6;
+            --teal-dark: #0d9488;
+            --white: #ffffff;
+            --off-white: #f5f7fa;
+            --text: #172536;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --card: #ffffff;
+            --radius: 14px;
+            --shadow: 0 12px 35px rgba(16, 29, 45, 0.07);
+        }
 
         * {
             margin: 0;
@@ -24,471 +35,661 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #0b1120;
-            color: #ffffff;
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+            color: var(--text);
+            background: var(--white);
             line-height: 1.7;
         }
 
-        :root {
-            --background: #0b1120;
-            --section: #111c2e;
-            --card: #172438;
-            --accent: #38bdf8;
-            --text: #ffffff;
-            --muted: #aab6c8;
-            --border: #334155;
+        a {
+            text-decoration: none;
         }
 
         .container {
-            width: 82%;
-            max-width: 1200px;
+            width: min(1120px, 88%);
             margin: auto;
         }
 
         .section {
-            padding: 90px 0;
+            padding: 95px 0;
         }
 
-        .section-tag {
-            color: var(--accent);
-            font-size: 13px;
-            font-weight: bold;
-            letter-spacing: 3px;
+        .section-label {
+            color: var(--teal-dark);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
             margin-bottom: 12px;
         }
 
-        .section-title {
-            font-size: 36px;
-            margin-bottom: 30px;
+        .section-heading {
+            font-size: clamp(30px, 4vw, 42px);
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 18px;
+            letter-spacing: -1px;
         }
 
-        .muted {
+        .section-intro {
             color: var(--muted);
+            max-width: 700px;
+            margin-bottom: 42px;
         }
 
-        /* =========================
-           2. NAVIGATION
-        ========================= */
+        /* NAVIGATION */
 
         header {
+            background: rgba(16, 29, 45, 0.97);
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(11, 17, 32, 0.96);
-            border-bottom: 1px solid var(--border);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
         }
 
         .navbar {
-            width: 82%;
-            max-width: 1200px;
-            margin: auto;
-            min-height: 75px;
+            min-height: 76px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 20px;
+            gap: 25px;
         }
 
         .logo {
+            color: var(--white);
             font-size: 23px;
-            font-weight: bold;
+            font-weight: 800;
             letter-spacing: 2px;
-            color: white;
-            text-decoration: none;
         }
 
         .logo span {
-            color: var(--accent);
+            color: var(--teal);
         }
 
         nav {
             display: flex;
-            gap: 25px;
-            flex-wrap: wrap;
+            align-items: center;
+            gap: 27px;
         }
 
         nav a {
             color: #cbd5e1;
-            text-decoration: none;
-            font-size: 14px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.2s;
         }
 
         nav a:hover {
-            color: var(--accent);
+            color: var(--teal);
         }
 
-        /* =========================
-           3. HERO / HOME
-        ========================= */
+        .nav-contact {
+            border: 1px solid var(--teal);
+            padding: 9px 16px;
+            border-radius: 6px;
+            color: var(--teal);
+        }
+
+        /* HERO */
 
         .hero {
-            min-height: 680px;
-            display: flex;
-            align-items: center;
             background:
-                radial-gradient(
-                    circle at 85% 25%,
-                    #18334d 0,
-                    transparent 35%
-                );
+                radial-gradient(circle at 85% 20%, #1c4551 0, transparent 34%),
+                linear-gradient(125deg, #101d2d, #172e43);
+            color: var(--white);
+            padding: 115px 0 105px;
         }
 
         .hero-content {
             max-width: 850px;
-            padding: 90px 0;
+        }
+
+        .hero-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: #a7f3e9;
+            background: rgba(22, 184, 166, 0.12);
+            border: 1px solid rgba(22, 184, 166, 0.35);
+            border-radius: 30px;
+            padding: 8px 15px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 27px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--teal);
+            border-radius: 50%;
         }
 
         .hero h1 {
-            font-size: clamp(42px, 7vw, 76px);
-            line-height: 1.12;
-            margin: 20px 0;
+            font-size: clamp(43px, 7vw, 76px);
+            line-height: 1.08;
+            letter-spacing: -2.5px;
+            margin-bottom: 24px;
         }
 
         .hero h1 span {
-            color: var(--accent);
+            color: var(--teal);
         }
 
         .hero-description {
-            color: var(--muted);
-            font-size: 18px;
-            max-width: 690px;
+            max-width: 700px;
+            color: #c4d0dc;
+            font-size: 17px;
             margin-bottom: 30px;
         }
 
-        .skills-tags {
+        .hero-tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 35px;
+            gap: 10px;
+            margin-bottom: 37px;
         }
 
-        .tag {
-            padding: 8px 17px;
-            border: 1px solid var(--border);
-            border-radius: 5px;
-            color: #cbd5e1;
-            font-size: 14px;
+        .hero-tag {
+            padding: 8px 14px;
+            border: 1px solid rgba(255,255,255,0.17);
+            border-radius: 6px;
+            color: #e2e8f0;
+            font-size: 13px;
         }
 
-        .button {
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .button-primary,
+        .button-outline {
             display: inline-block;
-            background: #0284c7;
-            color: white;
-            text-decoration: none;
-            padding: 13px 25px;
-            border-radius: 5px;
-            font-weight: bold;
-            transition: 0.3s;
+            padding: 13px 22px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.25s;
         }
 
-        .button:hover {
-            background: #0369a1;
+        .button-primary {
+            color: var(--navy);
+            background: var(--teal);
+        }
+
+        .button-primary:hover {
+            background: #5eead4;
             transform: translateY(-2px);
         }
 
-        /* =========================
-           4. ABOUT ME
-        ========================= */
+        .button-outline {
+            border: 1px solid #64748b;
+            color: var(--white);
+        }
+
+        .button-outline:hover {
+            border-color: var(--teal);
+            color: var(--teal);
+        }
+
+        /* PROFILE STRIP */
+
+        .profile-strip {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .profile-strip-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 27px 0;
+            gap: 20px;
+        }
+
+        .profile-item {
+            text-align: center;
+            padding: 5px 15px;
+        }
+
+        .profile-item strong {
+            display: block;
+            color: var(--navy);
+            font-size: 15px;
+        }
+
+        .profile-item span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* ABOUT */
 
         .about {
-            background: var(--section);
+            background: var(--off-white);
         }
 
-        .about-content {
-            max-width: 900px;
-        }
-
-        .about-content p {
-            color: var(--muted);
-            font-size: 17px;
-            margin-bottom: 20px;
-        }
-
-        .highlight-grid {
+        .about-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            margin-top: 35px;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 55px;
+            align-items: start;
         }
 
-        .highlight-card {
-            background: var(--card);
-            padding: 25px;
-            border: 1px solid var(--border);
-            border-radius: 8px;
+        .about-copy p {
+            color: var(--muted);
+            margin-bottom: 18px;
         }
 
-        .highlight-card h3 {
-            color: var(--accent);
-            margin-bottom: 10px;
+        .about-panel {
+            background: var(--navy);
+            color: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
         }
 
-        /* =========================
-           5. TECHNICAL SKILLS
-        ========================= */
+        .about-panel h3 {
+            font-size: 19px;
+            margin-bottom: 17px;
+        }
+
+        .about-panel ul {
+            list-style: none;
+        }
+
+        .about-panel li {
+            color: #cbd5e1;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 14px;
+        }
+
+        .about-panel li:last-child {
+            border-bottom: none;
+        }
+
+        .about-panel li::before {
+            content: "✓";
+            color: var(--teal);
+            font-weight: 800;
+            margin-right: 10px;
+        }
+
+        /* TRAINING */
+
+        .training {
+            background: var(--white);
+        }
+
+        .training-card {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            gap: 25px;
+            background: var(--navy);
+            color: var(--white);
+            padding: 38px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .training-card h3 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .training-card p {
+            color: #cbd5e1;
+            max-width: 700px;
+        }
+
+        .completed-label {
+            display: inline-block;
+            margin-top: 16px;
+            padding: 7px 13px;
+            border-radius: 5px;
+            background: rgba(22,184,166,0.15);
+            border: 1px solid rgba(22,184,166,0.45);
+            color: #99f6e4;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .training-tools {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            justify-content: flex-end;
+            max-width: 230px;
+        }
+
+        .training-tools span {
+            padding: 9px 13px;
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.13);
+            border-radius: 6px;
+            font-size: 12px;
+            color: #e2e8f0;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            background: var(--off-white);
+        }
 
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
+            gap: 18px;
         }
 
         .skill-card {
             background: var(--card);
             border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 25px;
-            transition: 0.3s;
+            padding: 25px 21px;
+            border-radius: var(--radius);
+            transition: 0.25s;
         }
 
         .skill-card:hover {
             transform: translateY(-5px);
-            border-color: var(--accent);
+            border-color: var(--teal);
+            box-shadow: var(--shadow);
+        }
+
+        .skill-number {
+            color: var(--teal-dark);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
         }
 
         .skill-card h3 {
-            color: var(--accent);
-            margin-bottom: 10px;
+            color: var(--navy);
+            font-size: 19px;
+            margin-bottom: 12px;
         }
 
         .skill-card p {
             color: var(--muted);
-            font-size: 14px;
+            font-size: 13px;
+            margin-bottom: 16px;
         }
 
-        /* =========================
-           6. PERFORMANCE
-        ========================= */
-
-        .performance {
-            background: var(--section);
+        .skill-card .skill-detail {
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 700;
+            border-top: 1px solid var(--border);
+            padding-top: 13px;
         }
 
-        .performance-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
+        /* PROJECTS */
 
-        .performance-card {
-            background: var(--card);
-            padding: 30px;
-            text-align: center;
-            border-radius: 8px;
-            border: 1px solid var(--border);
+        .projects {
+            background: var(--white);
         }
-
-        .score {
-            color: var(--accent);
-            font-size: 45px;
-            font-weight: bold;
-        }
-
-        .performance-card p {
-            color: var(--muted);
-        }
-
-        /* =========================
-           7. PROJECTS
-        ========================= */
 
         .project-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
+            gap: 23px;
         }
 
         .project-card {
-            background: var(--card);
-            padding: 30px;
-            border-radius: 8px;
             border: 1px solid var(--border);
-            transition: 0.3s;
+            border-radius: var(--radius);
+            padding: 29px;
+            background: var(--card);
+            display: flex;
+            flex-direction: column;
+            min-height: 290px;
+            transition: 0.25s;
         }
 
         .project-card:hover {
             transform: translateY(-5px);
-            border-color: var(--accent);
+            box-shadow: var(--shadow);
+            border-color: var(--teal);
+        }
+
+        .project-category {
+            color: var(--teal-dark);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.7px;
+            margin-bottom: 13px;
         }
 
         .project-card h3 {
-            margin-bottom: 12px;
+            color: var(--navy);
+            font-size: 21px;
+            margin-bottom: 11px;
         }
 
         .project-card p {
             color: var(--muted);
+            font-size: 14px;
             margin-bottom: 18px;
         }
 
-        .project-type {
-            color: var(--accent);
-            font-size: 12px;
-            font-weight: bold;
-            letter-spacing: 1px;
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-bottom: 22px;
+        }
+
+        .project-tags span {
+            font-size: 11px;
+            color: #475569;
+            background: var(--off-white);
+            border: 1px solid var(--border);
+            padding: 5px 9px;
+            border-radius: 4px;
         }
 
         .project-link {
-            color: var(--accent);
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: bold;
+            color: var(--teal-dark);
+            font-size: 13px;
+            font-weight: 800;
+            margin-top: auto;
         }
 
-        /* =========================
-           8. EDUCATION
-        ========================= */
+        .project-link:hover {
+            color: var(--navy);
+        }
+
+        /* EDUCATION */
 
         .education {
-            background: var(--section);
+            background: var(--off-white);
+        }
+
+        .education-list {
+            max-width: 850px;
         }
 
         .education-card {
-            border-left: 3px solid var(--accent);
-            padding: 15px 25px;
-            margin-bottom: 25px;
-            background: var(--card);
-            border-radius: 0 8px 8px 0;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--teal);
+            border-radius: 0 var(--radius) var(--radius) 0;
+            padding: 26px 29px;
+            margin-bottom: 19px;
         }
 
         .education-card h3 {
-            margin-bottom: 8px;
+            color: var(--navy);
+            font-size: 19px;
+            margin-bottom: 5px;
+        }
+
+        .education-place {
+            color: var(--teal-dark);
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 7px;
         }
 
         .education-card p {
             color: var(--muted);
+            font-size: 14px;
         }
 
-        /* =========================
-           9. CAREER INTERESTS
-        ========================= */
+        /* CAREER INTERESTS */
 
-        .interest-grid {
+        .career {
+            background: var(--white);
+        }
+
+        .career-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 15px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
         }
 
-        .interest {
+        .career-item {
             padding: 20px;
-            text-align: center;
-            background: var(--card);
+            background: var(--off-white);
             border: 1px solid var(--border);
-            border-radius: 7px;
-            color: #cbd5e1;
+            border-radius: 9px;
+            color: var(--navy);
+            font-size: 14px;
+            font-weight: 700;
+            text-align: center;
         }
 
-        /* =========================
-           10. CONTACT
-        ========================= */
+        /* CONTACT */
 
         .contact {
-            background: var(--section);
+            background: var(--navy);
+            color: var(--white);
             text-align: center;
         }
 
-        .contact-content {
-            max-width: 700px;
-            margin: auto;
+        .contact .section-heading {
+            color: var(--white);
         }
 
-        .contact-content p {
-            color: var(--muted);
-            margin-bottom: 25px;
+        .contact .section-intro {
+            color: #cbd5e1;
+            margin-left: auto;
+            margin-right: auto;
         }
 
-        .contact-links {
+        .contact-actions {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 15px;
+            gap: 13px;
         }
 
-        .secondary-button {
-            display: inline-block;
-            border: 1px solid var(--accent);
-            color: var(--accent);
-            text-decoration: none;
-            padding: 12px 23px;
-            border-radius: 5px;
+        .contact-note {
+            color: #94a3b8;
+            font-size: 13px;
+            margin-top: 25px;
         }
 
-        .secondary-button:hover {
-            background: var(--accent);
-            color: #0b1120;
-        }
-
-        /* =========================
-           11. FOOTER
-        ========================= */
+        /* FOOTER */
 
         footer {
+            background: #0b1522;
+            color: #94a3b8;
             text-align: center;
-            padding: 25px;
-            border-top: 1px solid var(--border);
-            color: #64748b;
-            font-size: 13px;
+            padding: 24px;
+            font-size: 12px;
         }
 
-        /* =========================
-           12. MOBILE RESPONSIVENESS
-        ========================= */
+        footer strong {
+            color: var(--teal);
+        }
 
-        @media (max-width: 850px) {
+        /* RESPONSIVE DESIGN */
 
-            .skills-grid,
-            .interest-grid {
+        @media (max-width: 900px) {
+            .skills-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .navbar {
-                flex-direction: column;
-                padding: 18px 0;
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
             }
 
-            nav {
-                justify-content: center;
-                gap: 15px;
+            .training-card {
+                grid-template-columns: 1fr;
             }
 
+            .training-tools {
+                justify-content: flex-start;
+                max-width: none;
+            }
         }
 
-        @media (max-width: 600px) {
-
-            .container,
-            .navbar {
+        @media (max-width: 650px) {
+            .container {
                 width: 90%;
             }
 
             .section {
-                padding: 65px 0;
+                padding: 70px 0;
             }
 
-            .highlight-grid,
-            .project-grid,
-            .performance-grid {
-                grid-template-columns: 1fr;
+            .navbar {
+                flex-direction: column;
+                justify-content: center;
+                padding: 15px 0;
+                gap: 13px;
             }
 
-            .skills-grid,
-            .interest-grid {
-                grid-template-columns: 1fr 1fr;
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 13px 18px;
             }
 
-            .section-title {
-                font-size: 29px;
+            nav a {
+                font-size: 12px;
             }
 
             .hero {
-                min-height: 600px;
+                padding: 85px 0;
+            }
+
+            .hero h1 {
+                letter-spacing: -1.5px;
             }
 
             .hero-description {
-                font-size: 16px;
+                font-size: 15px;
             }
 
-        }
+            .profile-strip-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
 
+            .skills-grid,
+            .project-grid,
+            .career-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .training-card {
+                padding: 26px;
+            }
+
+            .project-card {
+                min-height: auto;
+            }
+        }
     </style>
 </head>
 
@@ -497,112 +698,152 @@
     <!-- NAVIGATION -->
 
     <header>
-        <div class="navbar">
+        <div class="container navbar">
 
             <a href="#home" class="logo">QHAWE<span>.</span></a>
 
-            <nav>
+            <nav aria-label="Main navigation">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
+                <a href="#training">Training</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
                 <a href="#education">Education</a>
-                <a href="#contact">Contact</a>
+                <a href="#contact" class="nav-contact">Contact</a>
             </nav>
 
         </div>
     </header>
 
-    <!-- HOME / HERO -->
+
+    <!-- HERO -->
 
     <section class="hero" id="home">
         <div class="container">
 
             <div class="hero-content">
 
-                <p class="section-tag">
-                    DATA & BUSINESS ANALYTICS
-                </p>
+                <div class="hero-status">
+                    <span class="status-dot"></span>
+                    BBA GRADUATE · BIG DATA ANALYTICS TRAINING COMPLETED
+                </div>
 
                 <h1>
-                    Turning Data Into
-                    <span>Business Decisions.</span>
+                    Business Thinking.<br>
+                    <span>Data-Driven Solutions.</span>
                 </h1>
 
                 <p class="hero-description">
-                    Aspiring Data and Business Analyst with a
-                    background in Business Administration and
-                    practical training in Big Data Analytics.
-                    Interested in transforming business data
-                    into meaningful insights that support
-                    better decision-making.
+                    I am a Business Administration graduate with
+                    completed Big Data Analytics training through
+                    ORT SA. I apply business knowledge and practical
+                    analytical skills across Microsoft Excel,
+                    Power BI, SQL and Python to explore data,
+                    understand performance and support informed
+                    business decision-making.
                 </p>
 
-                <div class="skills-tags">
-                    <span class="tag">Microsoft Excel</span>
-                    <span class="tag">Power BI</span>
-                    <span class="tag">SQL</span>
-                    <span class="tag">Python</span>
+                <div class="hero-tags">
+                    <span class="hero-tag">Microsoft Excel</span>
+                    <span class="hero-tag">Power BI</span>
+                    <span class="hero-tag">SQL</span>
+                    <span class="hero-tag">Python</span>
+                    <span class="hero-tag">Business Analysis</span>
                 </div>
 
-                <a href="#projects" class="button">
-                    Explore My Work →
-                </a>
+                <div class="hero-actions">
+                    <a href="#projects" class="button-primary">
+                        Explore My Projects →
+                    </a>
+
+                    <a href="#contact" class="button-outline">
+                        Get In Touch
+                    </a>
+                </div>
 
             </div>
         </div>
     </section>
 
-    <!-- ABOUT ME -->
+
+    <!-- PROFESSIONAL SNAPSHOT -->
+
+    <section class="profile-strip">
+        <div class="container profile-strip-grid">
+
+            <div class="profile-item">
+                <strong>Business Administration</strong>
+                <span>University of KwaZulu-Natal</span>
+            </div>
+
+            <div class="profile-item">
+                <strong>Big Data Analytics</strong>
+                <span>ORT SA · Programme completed</span>
+            </div>
+
+            <div class="profile-item">
+                <strong>Four Analytical Tools</strong>
+                <span>Excel · Power BI · SQL · Python</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
 
     <section class="section about" id="about">
         <div class="container">
 
-            <div class="about-content">
+            <div class="about-grid">
 
-                <p class="section-tag">GET TO KNOW ME</p>
+                <div class="about-copy">
 
-                <h2 class="section-title">About Me</h2>
+                    <p class="section-label">PROFESSIONAL PROFILE</p>
 
-                <p>
-                    I am an aspiring Data and Business Analyst
-                    with an academic background in Business
-                    Administration and practical training in
-                    Big Data Analytics.
-                </p>
+                    <h2 class="section-heading">
+                        About Me
+                    </h2>
 
-                <p>
-                    My interests lie in using data to understand
-                    business performance, identify operational
-                    inefficiencies and support evidence-based
-                    decision-making.
-                </p>
+                    <p>
+                        My academic background is in Business
+                        Administration, where I developed an
+                        understanding of business management,
+                        organisational performance and the
+                        factors that influence business decisions.
+                    </p>
 
-                <p>
-                    I am particularly interested in Business
-                    Intelligence, Commercial Analytics, Supply
-                    Chain Analytics and Operations Analytics.
-                </p>
+                    <p>
+                        I have also completed the ORT SA Big Data
+                        Analytics programme, gaining practical
+                        exposure to Microsoft Excel, Power BI,
+                        SQL and Python. I have applied these tools
+                        through projects involving financial
+                        analysis, business reporting, sales data
+                        and student dropout analysis.
+                    </p>
 
-                <div class="highlight-grid">
+                    <p>
+                        I am interested in bringing together
+                        business understanding and analytical
+                        thinking to help organisations interpret
+                        information, monitor performance and
+                        identify opportunities for improvement.
+                    </p>
 
-                    <div class="highlight-card">
-                        <h3>Business Administration</h3>
-                        <p class="muted">
-                            Developing an understanding of
-                            business management, organisational
-                            performance and decision-making.
-                        </p>
-                    </div>
+                </div>
 
-                    <div class="highlight-card">
-                        <h3>Big Data Analytics</h3>
-                        <p class="muted">
-                            Practical training in Excel,
-                            Power BI, SQL and Python for
-                            data analysis.
-                        </p>
-                    </div>
+                <div class="about-panel">
+
+                    <h3>My Professional Focus</h3>
+
+                    <ul>
+                        <li>Business and data analysis</li>
+                        <li>Business intelligence and reporting</li>
+                        <li>Commercial performance analysis</li>
+                        <li>Supply chain and operations analytics</li>
+                        <li>Evidence-based decision support</li>
+                    </ul>
 
                 </div>
 
@@ -610,52 +851,149 @@
         </div>
     </section>
 
-    <!-- TECHNICAL SKILLS -->
 
-    <section class="section" id="skills">
+    <!-- COMPLETED TRAINING -->
+
+    <section class="section training" id="training">
         <div class="container">
 
-            <p class="section-tag">MY TOOLKIT</p>
+            <p class="section-label">PROFESSIONAL DEVELOPMENT</p>
 
-            <h2 class="section-title">
+            <h2 class="section-heading">
+                Completed Analytics Training
+            </h2>
+
+            <p class="section-intro">
+                Formal practical training in data analytics,
+                covering four core tools used in business
+                analysis and data-driven decision-making.
+            </p>
+
+            <div class="training-card">
+
+                <div>
+                    <h3>Big Data Analytics Programme</h3>
+
+                    <p>
+                        ORT SA
+                    </p>
+
+                    <p>
+                        Completed a 16-week programme with
+                        practical learning across Excel,
+                        Power BI, SQL and Python.
+                    </p>
+
+                    <span class="completed-label">
+                        PROGRAMME COMPLETED
+                    </span>
+                </div>
+
+                <div class="training-tools">
+                    <span>Excel</span>
+                    <span>Power BI</span>
+                    <span>SQL</span>
+                    <span>Python</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section class="section skills" id="skills">
+        <div class="container">
+
+            <p class="section-label">TECHNICAL CAPABILITIES</p>
+
+            <h2 class="section-heading">
                 Technical Skills
             </h2>
+
+            <p class="section-intro">
+                Tools and techniques applied through my
+                analytics training and portfolio projects.
+            </p>
 
             <div class="skills-grid">
 
                 <div class="skill-card">
+
+                    <div class="skill-number">01 / SPREADSHEET ANALYSIS</div>
+
                     <h3>Microsoft Excel</h3>
+
                     <p>
-                        Data organisation, spreadsheet
-                        analysis, formulas, PivotTables
-                        and financial reporting.
+                        Preparing, organising and analysing
+                        business data through spreadsheet
+                        functionality and reporting tools.
                     </p>
+
+                    <div class="skill-detail">
+                        Data cleaning · Formulas · PivotTables
+                        · Dashboards
+                    </div>
+
                 </div>
 
                 <div class="skill-card">
+
+                    <div class="skill-number">02 / BUSINESS INTELLIGENCE</div>
+
                     <h3>Power BI</h3>
+
                     <p>
-                        Data transformation, data modelling,
-                        DAX and interactive dashboards.
+                        Transforming data into structured
+                        models and interactive reports
+                        for business performance analysis.
                     </p>
+
+                    <div class="skill-detail">
+                        Power Query · Data Modelling · DAX
+                        · Visualisation
+                    </div>
+
                 </div>
 
                 <div class="skill-card">
+
+                    <div class="skill-number">03 / DATABASE ANALYSIS</div>
+
                     <h3>SQL</h3>
+
                     <p>
-                        Querying, filtering, joining
-                        tables and analysing structured
-                        relational data.
+                        Working with structured data
+                        and using SQL queries to retrieve,
+                        filter and explore information.
                     </p>
+
+                    <div class="skill-detail">
+                        SQL Server · Querying · Filtering
+                        · Data Exploration
+                    </div>
+
                 </div>
 
                 <div class="skill-card">
+
+                    <div class="skill-number">04 / PROGRAMMING</div>
+
                     <h3>Python</h3>
+
                     <p>
-                        Programming fundamentals and
-                        developing practical data
-                        analysis skills.
+                        Applying programming techniques
+                        to data analysis, exploratory
+                        work and predictive modelling.
                     </p>
+
+                    <div class="skill-detail">
+                        Python · Pandas · Data Analysis
+                        · Predictive Modelling
+                    </div>
+
                 </div>
 
             </div>
@@ -663,283 +1001,314 @@
         </div>
     </section>
 
-    <!-- PERFORMANCE -->
 
-    <section class="section performance">
+    <!-- PORTFOLIO PROJECTS -->
+
+    <section class="section projects" id="projects">
         <div class="container">
 
-            <p class="section-tag">ACADEMIC PERFORMANCE</p>
+            <p class="section-label">SELECTED PORTFOLIO WORK</p>
 
-            <h2 class="section-title">
-                Analytics Training Results
-            </h2>
-
-            <p class="muted">
-                Recorded module results from my
-                ORT SA Big Data Analytics training.
-            </p>
-
-            <div class="performance-grid">
-
-                <div class="performance-card">
-                    <div class="score">82%</div>
-                    <h3>Excel</h3>
-                    <p>Module Result</p>
-                </div>
-
-                <div class="performance-card">
-                    <div class="score">92%</div>
-                    <h3>Power BI</h3>
-                    <p>Module Result</p>
-                </div>
-
-                <div class="performance-card">
-                    <div class="score">86%</div>
-                    <h3>SQL</h3>
-                    <p>Module Result</p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-
-    <section class="section" id="projects">
-        <div class="container">
-
-            <p class="section-tag">MY WORK</p>
-
-            <h2 class="section-title">
+            <h2 class="section-heading">
                 Featured Projects
             </h2>
 
-            <p class="muted">
-                Practical projects demonstrating my
-                developing analytical and technical skills.
+            <p class="section-intro">
+                Practical work demonstrating the application
+                of analytical tools to different data and
+                business-related problems.
             </p>
 
             <div class="project-grid">
 
-                <div class="project-card">
+                <!-- EXCEL -->
 
-                    <span class="project-type">
+                <article class="project-card">
+
+                    <div class="project-category">
                         MICROSOFT EXCEL
-                    </span>
+                    </div>
 
-                    <h3>Financials Dashboard</h3>
-
-                    <p>
-                        An Excel-based financial analysis
-                        project. Explore the supporting
-                        project files and dashboard.
-                    </p>
-
-                    <a href="https://github.com/qh4wendl0vu/BIG-DATA-ANALYTICS-CAPSTONE"
-                       class="project-link"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Repository →
-                    </a>
-
-                </div>
-
-                <div class="project-card">
-
-                    <span class="project-type">
-                        EXCEL & BIG DATA
-                    </span>
-
-                    <h3>Application of Excel to Big Data</h3>
+                    <h3>Financial Data Analysis</h3>
 
                     <p>
-                        A practical project exploring
-                        the application of Excel within
-                        a Big Data Analytics learning context.
+                        A financial analysis project using
+                        Excel workbooks and a dashboard to
+                        explore financial performance and
+                        present business information.
                     </p>
 
-                    <a href="https://github.com/qh4wendl0vu/BIG-DATA-ANALYTICS-CAPSTONE"
-                       class="project-link"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Repository →
+                    <div class="project-tags">
+                        <span>Excel</span>
+                        <span>Financial Analysis</span>
+                        <span>Dashboarding</span>
+                        <span>PivotTables</span>
+                    </div>
+
+                    <a
+                        href="./Excel/Financial-Data-Analysis/"
+                        class="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Explore Excel Project →
                     </a>
 
-                </div>
+                </article>
 
-                <div class="project-card">
 
-                    <span class="project-type">
+                <!-- POWER BI -->
+
+                <article class="project-card">
+
+                    <div class="project-category">
                         POWER BI
-                    </span>
+                    </div>
 
-                    <h3>Power BI Projects</h3>
-
-                    <p>
-                        A collection of business intelligence
-                        and data visualisation work.
-                        Project details will be added as
-                        the portfolio develops.
-                    </p>
-
-                    <span class="muted">
-                        More projects coming soon.
-                    </span>
-
-                </div>
-
-                <div class="project-card">
-
-                    <span class="project-type">
-                        SQL & PYTHON
-                    </span>
-
-                    <h3>Data Analysis Projects</h3>
+                    <h3>Business Sales Report</h3>
 
                     <p>
-                        Developing practical experience in
-                        querying, processing and analysing
-                        business datasets.
+                        A five-page Power BI reporting project
+                        involving data preparation, data
+                        modelling, DAX measures and interactive
+                        business visualisations.
                     </p>
 
-                    <span class="muted">
-                        More projects coming soon.
-                    </span>
+                    <div class="project-tags">
+                        <span>Power BI</span>
+                        <span>Power Query</span>
+                        <span>DAX</span>
+                        <span>Data Modelling</span>
+                    </div>
 
-                </div>
+                    <a
+                        href="./PowerBI/Business-Sales-Report/"
+                        class="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Explore Power BI Project →
+                    </a>
+
+                </article>
+
+
+                <!-- SQL -->
+
+                <article class="project-card">
+
+                    <div class="project-category">
+                        SQL SERVER
+                    </div>
+
+                    <h3>Cafe Sales Analysis</h3>
+
+                    <p>
+                        A SQL-based café sales project
+                        containing original and cleaned
+                        datasets, supporting documentation
+                        and an SQL script for working
+                        with the prepared data.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>SQL Server</span>
+                        <span>Data Preparation</span>
+                        <span>CSV</span>
+                        <span>Data Exploration</span>
+                    </div>
+
+                    <a
+                        href="./SQL/SQL_Project_01_Cafe_Sales/"
+                        class="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Explore SQL Project →
+                    </a>
+
+                </article>
+
+
+                <!-- PYTHON -->
+
+                <article class="project-card">
+
+                    <div class="project-category">
+                        PYTHON
+                    </div>
+
+                    <h3>Student Dropout Analysis</h3>
+
+                    <p>
+                        A Python-based analytical project
+                        exploring student dropout data
+                        through a notebook and predictive
+                        modelling workflow.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Jupyter Notebook</span>
+                        <span>Data Analysis</span>
+                        <span>Predictive Modelling</span>
+                    </div>
+
+                    <a
+                        href="./Python/Student-Dropout-Analysis/"
+                        class="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Explore Python Project →
+                    </a>
+
+                </article>
 
             </div>
 
         </div>
     </section>
+
 
     <!-- EDUCATION -->
 
     <section class="section education" id="education">
         <div class="container">
 
-            <p class="section-tag">MY BACKGROUND</p>
+            <p class="section-label">ACADEMIC BACKGROUND</p>
 
-            <h2 class="section-title">
+            <h2 class="section-heading">
                 Education & Training
             </h2>
 
-            <div class="education-card">
+            <div class="education-list">
 
-                <h3>
-                    Bachelor of Business Administration
-                </h3>
+                <div class="education-card">
 
-                <p>
-                    University of KwaZulu-Natal (UKZN)
-                </p>
+                    <h3>
+                        Bachelor of Business Administration
+                    </h3>
 
-                <p>
-                    2024 – 2026 | In progress
-                </p>
+                    <div class="education-place">
+                        University of KwaZulu-Natal
+                    </div>
 
-            </div>
+                    <p>
+                        2024 – 2026 | Degree completed
+                    </p>
 
-            <div class="education-card">
+                    <p>
+                        Academic focus: Business Administration
+                        and Business Management.
+                    </p>
 
-                <h3>Big Data Analytics</h3>
+                </div>
 
-                <p>
-                    ORT SA
-                </p>
+                <div class="education-card">
 
-                <p>
-                    Practical training in Excel,
-                    Power BI, SQL and Python.
-                </p>
+                    <h3>Big Data Analytics Programme</h3>
+
+                    <div class="education-place">
+                        ORT SA
+                    </div>
+
+                    <p>
+                        2026 | Programme completed
+                    </p>
+
+                    <p>
+                        Practical training in Microsoft Excel,
+                        Power BI, SQL and Python.
+                    </p>
+
+                </div>
 
             </div>
 
         </div>
     </section>
+
 
     <!-- CAREER INTERESTS -->
 
-    <section class="section">
+    <section class="section career">
         <div class="container">
 
-            <p class="section-tag">CAREER DIRECTION</p>
+            <p class="section-label">CAREER DIRECTION</p>
 
-            <h2 class="section-title">
-                Areas of Interest
+            <h2 class="section-heading">
+                Areas of Professional Interest
             </h2>
 
-            <div class="interest-grid">
+            <p class="section-intro">
+                Interested in entry-level opportunities
+                where business knowledge and analytical
+                capabilities can contribute to organisational
+                performance.
+            </p>
 
-                <div class="interest">
-                    Business Intelligence
-                </div>
+            <div class="career-grid">
 
-                <div class="interest">
-                    Commercial Analytics
-                </div>
-
-                <div class="interest">
-                    Supply Chain Analytics
-                </div>
-
-                <div class="interest">
-                    Operations Analytics
-                </div>
+                <div class="career-item">Data Analytics</div>
+                <div class="career-item">Business Intelligence</div>
+                <div class="career-item">Business Analysis</div>
+                <div class="career-item">Commercial Analytics</div>
+                <div class="career-item">Supply Chain Analytics</div>
+                <div class="career-item">Operations Analytics</div>
 
             </div>
 
         </div>
     </section>
+
 
     <!-- CONTACT -->
 
     <section class="section contact" id="contact">
         <div class="container">
 
-            <div class="contact-content">
+            <p class="section-label">CONNECT WITH ME</p>
 
-                <p class="section-tag">LET'S CONNECT</p>
+            <h2 class="section-heading">
+                Let's Connect
+            </h2>
 
-                <h2 class="section-title">
-                    Interested in Working Together?
-                </h2>
+            <p class="section-intro">
+                I am interested in entry-level opportunities,
+                professional development and opportunities
+                to apply analytical skills in business
+                environments.
+            </p>
 
-                <p>
-                    I welcome opportunities to learn,
-                    collaborate and contribute to
-                    data-driven business environments.
-                </p>
+            <div class="contact-actions">
 
-                <div class="contact-links">
-
-                    <a href="https://github.com/qh4wendl0vu"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="button">
-                        GitHub Profile
-                    </a>
-
-                </div>
+                <a
+                    href="https://github.com/qh4wendl0vu"
+                    class="button-primary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Visit My GitHub →
+                </a>
 
             </div>
+
+            <p class="contact-note">
+                Data Analytics · Business Intelligence
+                · Business Administration
+            </p>
 
         </div>
     </section>
 
+
     <!-- FOOTER -->
 
     <footer>
-
         <p>
-            © 2026 Qhawe | Data & Business Analytics Portfolio
+            © 2026 <strong>Qhawe Ndlovu</strong> |
+            Data & Business Analytics Portfolio
         </p>
 
         <p>
             Built with HTML and CSS.
         </p>
-
     </footer>
 
 </body>
